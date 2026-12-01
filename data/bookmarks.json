@@ -4816,6 +4816,23 @@
       ],
       "favorite": false,
       "createdAt": "2026-11-26T17:52:33.896Z"
+    },
+    {
+      "id": "a3d71d3b-c9bd-4099-babc-ff2545e72110",
+      "url": "https://geopeaks.com/pt/",
+      "title": "GeoPeaks — Montanhas reais, exploráveis em 3D",
+      "description": "",
+      "tags": [
+        "Jogos de Browser",
+        "Curiosidade",
+        "Mapas"
+      ],
+      "categories": [
+        "Internet",
+        "Jogos"
+      ],
+      "favorite": false,
+      "createdAt": "2026-12-01T00:54:54.264Z"
     }
   ]
 }
