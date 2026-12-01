@@ -15,7 +15,8 @@
         "Compras",
         "Televisão",
         "Design",
-        "Tecnologia"
+        "Tecnologia",
+        "Sociedade"
       ]
     },
     {
@@ -4555,10 +4556,12 @@
         "Literatura",
         "Ensaios",
         "Reportagens",
-        "Ler"
+        "Ler",
+        "Sociedade"
       ],
       "favorite": false,
-      "createdAt": "2026-11-10T16:32:40.378Z"
+      "createdAt": "2026-11-10T16:32:40.378Z",
+      "favoriteNote": ""
     },
     {
       "id": "220d43b5-c866-40bd-9c68-6bfeac774253",
