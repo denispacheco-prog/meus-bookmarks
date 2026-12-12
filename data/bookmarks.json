@@ -4905,6 +4905,24 @@
       ],
       "favorite": false,
       "createdAt": "2026-12-12T20:56:43.840Z"
+    },
+    {
+      "id": "32e9e431-e196-49f1-8e78-180759246070",
+      "url": "https://watabou.github.io/city.html",
+      "title": "Watabou's Procgen Arcana: City",
+      "description": "",
+      "tags": [
+        "Mapas",
+        "RPG",
+        "Cidades"
+      ],
+      "categories": [
+        "Design",
+        "Jogos",
+        "Ferramenta"
+      ],
+      "favorite": false,
+      "createdAt": "2026-12-12T20:57:06.228Z"
     }
   ]
 }
