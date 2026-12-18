@@ -4959,6 +4959,22 @@
       ],
       "favorite": false,
       "createdAt": "2026-12-18T15:50:45.233Z"
+    },
+    {
+      "id": "19e53348-c14f-4a2a-bdf3-dab1705b14e5",
+      "url": "https://browsergp.com/",
+      "title": "Browser GP",
+      "description": "",
+      "tags": [
+        "Jogos de Browser",
+        "Corrida",
+        "Fórmula 1"
+      ],
+      "categories": [
+        "Jogos"
+      ],
+      "favorite": false,
+      "createdAt": "2026-12-18T15:57:00.790Z"
     }
   ]
 }
