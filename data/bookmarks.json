@@ -4942,6 +4942,23 @@
       ],
       "favorite": false,
       "createdAt": "2026-12-18T15:46:59.850Z"
+    },
+    {
+      "id": "c220800c-e788-44dc-bba6-ee498f926a32",
+      "url": "https://swingverse.app/",
+      "title": "Swingverse",
+      "description": "",
+      "tags": [
+        "Jogos de Browser",
+        "Homem-Aranha",
+        "Sites Legais"
+      ],
+      "categories": [
+        "Internet",
+        "Jogos"
+      ],
+      "favorite": false,
+      "createdAt": "2026-12-18T15:50:45.233Z"
     }
   ]
 }
