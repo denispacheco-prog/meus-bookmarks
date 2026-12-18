@@ -4923,6 +4923,25 @@
       ],
       "favorite": false,
       "createdAt": "2026-12-12T20:57:06.228Z"
+    },
+    {
+      "id": "cdb0077a-39e2-43f2-a015-e7fce3d80eb2",
+      "url": "https://lumitheca.com/",
+      "title": "Lumitheca | Esoteric Books, Art & Guided Practices",
+      "description": "",
+      "tags": [
+        "Magia",
+        "Arte",
+        "Biblioteca",
+        "Catálogo",
+        "Livros Esotéricos"
+      ],
+      "categories": [
+        "Literatura",
+        "Acervo"
+      ],
+      "favorite": false,
+      "createdAt": "2026-12-18T15:46:59.850Z"
     }
   ]
 }
