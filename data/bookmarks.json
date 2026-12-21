@@ -4957,6 +4957,25 @@
       ],
       "favorite": false,
       "createdAt": "2026-12-18T15:57:00.790Z"
+    },
+    {
+      "id": "39f80f9e-1250-4545-ab91-0fcf9dd1f0f4",
+      "url": "https://gloobr.com/",
+      "title": "GLOOBR · Live world news map",
+      "description": "",
+      "tags": [
+        "Monitoramento",
+        "Inteligência Artificial",
+        "Mapas"
+      ],
+      "categories": [
+        "Internet",
+        "Sociedade",
+        "Notícias",
+        "Ferramenta"
+      ],
+      "favorite": false,
+      "createdAt": "2026-12-21T19:50:16.459Z"
     }
   ]
 }
