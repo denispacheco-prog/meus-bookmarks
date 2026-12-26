@@ -4995,6 +4995,26 @@
       "favorite": false,
       "createdAt": "2026-12-26T18:22:47.152Z",
       "favoriteNote": ""
+    },
+    {
+      "id": "264fa323-edb6-4d1c-862b-9a1725104a68",
+      "url": "https://ccm.artesp.sp.gov.br/mobilidade-urbana/#lugar",
+      "title": "Mobilidade Urbana - Portal CCM",
+      "description": "",
+      "tags": [
+        "Mapas",
+        "São Paulo",
+        "Mobilidade",
+        "Ônibus",
+        "Metrô",
+        "Trânsito"
+      ],
+      "categories": [
+        "Internet",
+        "Ferramenta"
+      ],
+      "favorite": false,
+      "createdAt": "2026-12-26T18:41:17.690Z"
     }
   ]
 }
