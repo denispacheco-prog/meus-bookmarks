@@ -5035,6 +5035,25 @@
       ],
       "favorite": false,
       "createdAt": "2026-12-31T01:08:12.228Z"
+    },
+    {
+      "id": "353b0c84-0bba-44fe-832c-7bc34f000289",
+      "url": "https://rateyourmusic.com/",
+      "title": "RYM - Rate Your Music",
+      "description": "",
+      "tags": [
+        "Comunidade",
+        "Discos",
+        "Rankings",
+        "Albums",
+        "Bandas"
+      ],
+      "categories": [
+        "Música",
+        "Acervo"
+      ],
+      "favorite": false,
+      "createdAt": "2027-01-02T14:16:21.649Z"
     }
   ]
 }
